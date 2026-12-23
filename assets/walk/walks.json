@@ -1,0 +1,134 @@
+{
+ "walk-opening-drone": {
+  "l": 30,
+  "p": 20,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Flying in towards the school building",
+  "alt": "Aerial view moving slowly along the front of the school building, two yellow buses in front",
+  "plate": "The school building from the air · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-opening-steps": {
+  "l": 30,
+  "p": 20,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Flying in over the front gate",
+  "alt": "From the air, the camera moves forward over the opening in the front wall; vans stand on the road and people walk in",
+  "plate": "Over the front gate towards the school · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-1-gate": {
+  "l": 48,
+  "p": 30,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "A boy walks in through the gate",
+  "alt": "Seen from behind, a boy in white walks through the open school gate onto the ground",
+  "plate": "A boy walks in through the school gate on Sports Meet day · 12 January 2019"
+ },
+ "walk-1-door": {
+  "l": 30,
+  "p": 20,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "From the gate to the front steps, from the air",
+  "alt": "From above, the camera turns and tilts down onto children climbing the front steps",
+  "plate": "Children go in up the front steps · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-2-corridor": {
+  "l": 65,
+  "p": 41,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Walking down an upstairs corridor",
+  "alt": "A slow forward walk down an empty upstairs corridor, classroom doors on the left, the courtyard on the right",
+  "plate": "An upstairs corridor · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-5-ground-pan": {
+  "l": 62,
+  "p": 39,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Along the running track to the stage",
+  "alt": "The camera pans along the running track and its cones to the decorated stage in front of the school building",
+  "plate": "The ground and the stage on Sports Meet day · 12 January 2019"
+ },
+ "walk-5-volleyball-boys": {
+  "l": 60,
+  "p": 37,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Above the boys' volleyball game",
+  "alt": "Seen from straight above, boys play volleyball on a sand court while the camera turns slowly",
+  "plate": "Volleyball, boys · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-5-ground": {
+  "l": 36,
+  "p": 24,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Over the front ground to the girls’ volleyball",
+  "alt": "From above, the camera drifts over the front ground towards girls playing volleyball",
+  "plate": "Girls play volleyball on the front ground · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-6-hall": {
+  "l": 55,
+  "p": 35,
+  "w": 1120,
+  "h": 630,
+  "pw": 562,
+  "ph": 750,
+  "what": "Walking in to the Annual Day hall",
+  "alt": "Moving towards the open doors of a hall, up the steps, with no people",
+  "plate": "The entrance of the hired hall for the Annual Day · 2025–26"
+ },
+ "walk-7-gate-again": {
+  "l": 30,
+  "p": 20,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Past the gate post to the open gate",
+  "alt": "The camera slides past a concrete gate post; the post leaves the frame and the open gate and the ground remain, the Sports Meet stage far beyond",
+  "plate": "The school gate, open to the ground · Sports Meet · 12 January 2019"
+ },
+ "walk-closing-assembly": {
+  "l": 71,
+  "p": 45,
+  "w": 1280,
+  "h": 720,
+  "pw": 633,
+  "ph": 844,
+  "what": "Rising over the morning assembly",
+  "alt": "Seen from straight above, the camera drifts over the boys' rows and the girls' rows in front of the entrance",
+  "plate": "Morning assembly, seen from straight above · 2022–23 · filmed when the school followed CBSE"
+ },
+ "walk-closing-drone": {
+  "l": 59,
+  "p": 37,
+  "w": 1280,
+  "h": 720,
+  "pw": 720,
+  "ph": 960,
+  "what": "Flying forward over the morning assembly",
+  "alt": "From the air, the camera flies forward over the rows of the morning assembly beside the school building",
+  "plate": "Morning assembly from the air · 2022–23 · filmed when the school followed CBSE"
+ }
+}
